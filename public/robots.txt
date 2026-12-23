@@ -1,0 +1,11 @@
+# SEO crawlers: they open thousands of old match pages, which are heavy to render and
+# push the Worker over its CPU limit. Search engines are welcome.
+User-agent: SERankingBacklinksBot
+User-agent: SemrushBot
+User-agent: AhrefsBot
+User-agent: MJ12bot
+User-agent: DotBot
+Disallow: /
+
+User-agent: *
+Disallow:
